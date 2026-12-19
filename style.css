@@ -1,0 +1,87 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 250px;
+  background: #111;
+  padding: 25px;
+  border-right: 1px solid #292929;
+}
+
+.sidebar h2 span,
+header span {
+  color: #ff2525;
+}
+
+button {
+  background: #e52222;
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+header {
+  padding: 22px;
+  border-bottom: 1px solid #292929;
+  font-weight: bold;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 30px;
+}
+
+.message {
+  background: #181818;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 12px 0;
+  white-space: pre-wrap;
+}
+
+#chatForm {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  background: #181818;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 15px;
+  color: white;
+}
+
+@media(max-width: 600px) {
+  .sidebar {
+    width: 85px;
+    padding: 10px;
+  }
+  .sidebar h2 {
+    font-size: 13px;
+  }
+}
